@@ -1,8 +1,17 @@
-"""Assemble les pages et articles de wordpress/ en un fichier d'import WordPress (WXR) unique."""
+"""Assemble les pages et articles d'une version (xp ou pro) en un fichier d'import WordPress (WXR) unique.
+Les images hébergées sur GitHub Pages sont ajoutées comme pièces jointes : l'importeur les copie dans la
+médiathèque WordPress et remplace leurs adresses dans les pages.
+Usage : python3 wordpress/export_wxr.py xp   (ou pro)"""
+import re
+import sys
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-DOSSIER = Path(__file__).parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from blocs import BASE  # noqa: E402
+
+VERSION = sys.argv[1]
+DOSSIER = Path(__file__).parent / VERSION
 DATE = "2026-12-13 12:00:00"
 
 # fichier, titre, slug, id parent (0 = aucun)
@@ -21,12 +30,12 @@ PAGES = [
     (12, "12-contact", "Contact", "contact", 0),
 ]
 
-# id, fichier, titre, slug, (slug catégorie, nom), [(slug étiquette, nom)]
+# id, fichier, titre, slug, (slug catégorie, nom), [(slug étiquette, nom)], image mise en avant
 ARTICLES = [
     (21, "article-1-portfolio-xp", "Mon portfolio façon Windows XP : comment je l'ai construit", "portfolio-windows-xp",
-     ("projets-web", "Projets web"), [("html", "HTML"), ("css", "CSS"), ("javascript", "JavaScript"), ("github-pages", "GitHub Pages")]),
+     ("projets-web", "Projets web"), [("html", "HTML"), ("css", "CSS"), ("javascript", "JavaScript"), ("github-pages", "GitHub Pages")], "capture-bureau.jpg"),
     (22, "article-2-intro-3d", "De la 3D à l'écran : l'intro de mon site", "intro-3d",
-     ("creation-3d", "Création 3D"), [("3d", "3D"), ("rendu", "rendu"), ("animation", "animation")]),
+     ("creation-3d", "Création 3D"), [("3d", "3D"), ("rendu", "rendu"), ("animation", "animation")], "intro.jpg"),
 ]
 
 
@@ -34,7 +43,15 @@ def cdata(texte):
     return "<![CDATA[" + texte.replace("]]>", "]]]]><![CDATA[>") + "]]>"
 
 
-def item(post_id, titre, slug, contenu, type_, parent=0, ordre=0, termes="", meta=""):
+def postmeta(cle, valeur):
+    return f"""
+    <wp:postmeta>
+      <wp:meta_key>{cdata(cle)}</wp:meta_key>
+      <wp:meta_value>{cdata(str(valeur))}</wp:meta_value>
+    </wp:postmeta>"""
+
+
+def item(post_id, titre, slug, contenu, type_, parent=0, ordre=0, termes="", meta="", piece_jointe=""):
     return f"""
   <item>
     <title>{escape(titre)}</title>
@@ -52,29 +69,38 @@ def item(post_id, titre, slug, contenu, type_, parent=0, ordre=0, termes="", met
     <wp:menu_order>{ordre}</wp:menu_order>
     <wp:post_type>{cdata(type_)}</wp:post_type>
     <wp:post_password>{cdata("")}</wp:post_password>
-    <wp:is_sticky>0</wp:is_sticky>{termes}{meta}
+    <wp:is_sticky>0</wp:is_sticky>{piece_jointe}{termes}{meta}
   </item>"""
 
 
+contenus = {f: (DOSSIER / "pages" / f"{f}.html").read_text(encoding="utf-8") for _, f, *_ in PAGES}
+contenus |= {f: (DOSSIER / "articles" / f"{f}.html").read_text(encoding="utf-8") for _, f, *_ in ARTICLES}
+
+# Toutes les images de GitHub Pages utilisées, plus les images mises en avant
+images = sorted(set(re.findall(re.escape(BASE) + r"/assets/[\w/.-]+\.(?:jpg|png)", "".join(contenus.values())))
+                | {f"{BASE}/assets/web/{a[6]}" for a in ARTICLES})
+ID_IMAGE = {url: 100 + i for i, url in enumerate(images)}
+
 items = []
+for url, post_id in ID_IMAGE.items():
+    nom = url.rsplit("/", 1)[1]
+    items.append(item(post_id, nom.rsplit(".", 1)[0], nom.rsplit(".", 1)[0], "", "attachment",
+                      piece_jointe=f"\n    <wp:attachment_url>{cdata(url)}</wp:attachment_url>"))
+
 for post_id, fichier, titre, slug, parent in PAGES:
-    contenu = (DOSSIER / "pages" / f"{fichier}.html").read_text(encoding="utf-8")
-    meta = f"""
-    <wp:postmeta>
-      <wp:meta_key>{cdata("_wp_page_template")}</wp:meta_key>
-      <wp:meta_value>{cdata("page-no-title")}</wp:meta_value>
-    </wp:postmeta>"""
-    items.append(item(post_id, titre, slug, contenu, "page", parent, post_id, meta=meta))
+    items.append(item(post_id, titre, slug, contenus[fichier], "page", parent, post_id,
+                      meta=postmeta("_wp_page_template", "page-no-title")))
 
 categories, etiquettes = {}, {}
-for post_id, fichier, titre, slug, (cat_slug, cat_nom), tags in ARTICLES:
-    contenu = (DOSSIER / "articles" / f"{fichier}.html").read_text(encoding="utf-8")
+for post_id, fichier, titre, slug, (cat_slug, cat_nom), tags, une in ARTICLES:
+    contenu = contenus[fichier]
     categories[cat_slug] = cat_nom
     termes = f'\n    <category domain="category" nicename="{cat_slug}">{cdata(cat_nom)}</category>'
     for tag_slug, tag_nom in tags:
         etiquettes[tag_slug] = tag_nom
         termes += f'\n    <category domain="post_tag" nicename="{tag_slug}">{cdata(tag_nom)}</category>'
-    items.append(item(post_id, titre, slug, contenu, "post", termes=termes))
+    items.append(item(post_id, titre, slug, contenu, "post", termes=termes,
+                      meta=postmeta("_thumbnail_id", ID_IMAGE[f"{BASE}/assets/web/{une}"])))
 
 termes_globaux = "".join(
     f"\n  <wp:category><wp:category_nicename>{cdata(s)}</wp:category_nicename><wp:category_parent>{cdata('')}</wp:category_parent>"
@@ -101,5 +127,6 @@ xml = f"""<?xml version="1.0" encoding="UTF-8" ?>
 </channel>
 </rss>
 """
-(DOSSIER / "import-wordpress.xml").write_text(xml, encoding="utf-8")
-print(f"{len(PAGES)} pages et {len(ARTICLES)} articles -> import-wordpress.xml")
+sortie = DOSSIER / f"import-{VERSION}.xml"
+sortie.write_text(xml, encoding="utf-8")
+print(f"{len(PAGES)} pages, {len(ARTICLES)} articles, {len(images)} images -> {sortie.relative_to(DOSSIER.parent.parent)}")
