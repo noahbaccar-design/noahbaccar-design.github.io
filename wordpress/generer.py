@@ -180,7 +180,7 @@ def a_completer(texte):
     return f'<mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>{texte}</em></mark>'
 
 
-def fenetre(titre_fenetre, icone, menus, blocs, retour="/", largeur="760px"):
+def fenetre(titre_fenetre, icone, menus, blocs, retour="/"):
     """Une fenêtre Windows XP : barre de titre bleue, bouton ✕ qui ramène au bureau, barre de menus, contenu blanc."""
     barre_titre = groupe([
         paragraphe(f'<img class="wp-image-0" style="width:16px" src="{icone}" alt=""> {titre_fenetre}',
@@ -200,21 +200,22 @@ def fenetre(titre_fenetre, icone, menus, blocs, retour="/", largeur="760px"):
     barre_menus = paragraphe("&nbsp;&nbsp;&nbsp;".join(menus), style={"color": {"text": "#000000"}, "typography": {"fontSize": "12px"}})
 
     contenu = groupe(blocs, style={"color": {"background": "#ffffff", "text": "#000000"}, "border": {"color": "#7f9db9", "width": "1px"},
-                                   "spacing": {"padding": {"top": "16px", "bottom": "16px", "left": "20px", "right": "20px"}}})
+                                   "spacing": {"padding": {"top": "16px", "bottom": "16px", "left": "20px", "right": "20px"}}},
+                     layout={"type": "default"})
 
-    corps = groupe([barre_menus, contenu], style={"spacing": {"padding": {"top": "2px", "bottom": "4px", "left": "4px", "right": "4px"}}})
+    corps = groupe([barre_menus, contenu], style={"spacing": {"padding": {"top": "2px", "bottom": "4px", "left": "4px", "right": "4px"}}},
+                   layout={"type": "default"})
 
     return groupe([barre_titre, corps],
                   style={"color": {"background": "#ece9d8"}, "border": {"color": "#0831d9", "width": "3px", "radius": {"topLeft": "9px", "topRight": "9px"}},
                          "spacing": {"padding": {"top": "0px", "bottom": "0px", "left": "0px", "right": "0px"}}},
-                  extra_attrs={"align": "wide"} if False else None,
-                  layout={"type": "constrained", "contentSize": largeur})
+                  layout={"type": "default"})
 
 
-def bureau_fond(blocs, position="center center"):
+def bureau_fond(blocs, position="center center", largeur="820px"):
     """Fond d'écran Bliss en bloc Cover pleine largeur."""
     attrs = {"url": f"{IMG}/bliss.jpg", "dimRatio": 0, "minHeight": 100, "minHeightUnit": "vh", "isDark": False,
-             "align": "full", "layout": {"type": "constrained", "contentSize": "820px", "wideSize": "1200px"}}
+             "align": "full", "layout": {"type": "constrained", "contentSize": largeur, "wideSize": "1200px"}}
     classes = ["wp-block-cover", "alignfull", "is-light"]
     if position != "center center":
         attrs["contentPosition"] = position
@@ -226,8 +227,8 @@ def bureau_fond(blocs, position="center center"):
     return balise("cover", attrs, ouverture, "</div></div>", "\n" + "\n\n".join(blocs) + "\n")
 
 
-def page_fenetre(*args, **kwargs):
-    return bureau_fond([fenetre(*args, **kwargs)])
+def page_fenetre(*args, largeur="760px", **kwargs):
+    return bureau_fond([fenetre(*args, **kwargs)], largeur=largeur)
 
 
 MENU_BLOC_NOTES = ["Fichier", "Edition", "Format", "Affichage", "?"]
@@ -293,7 +294,7 @@ PAGES["01-bureau"] = bureau_fond([
     grille_icones,
     '<!-- wp:spacer {"height":"35vh"} -->\n<div style="height:35vh" aria-hidden="true" class="wp-block-spacer"></div>\n<!-- /wp:spacer -->',
     barre_taches,
-], position="top left")
+], position="top left", largeur="1200px")
 
 # ===================== Pages fenêtres =====================
 PAGES["02-ma-video"] = page_fenetre("MA_VIDÉO - Lecteur Windows Media", f"{ICO}/video.png", MENU_LECTEUR, [
