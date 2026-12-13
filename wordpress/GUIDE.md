@@ -5,12 +5,11 @@ Chaque page est une « fenêtre XP » posée sur le fond Bliss. Le bouton ✕ ra
 
 ## 0. Avant de commencer
 
-1. **Mets d'abord la page GitHub Pages en ligne.** Les images (fond, icônes XP, captures) sont chargées depuis ton site GitHub.
+1. La page GitHub Pages est en ligne (https://noahbaccar-design.github.io) : les images (fond, icônes XP, captures) sont chargées depuis ce site.
 2. Dans **tous** les fichiers, remplace ces marqueurs avec « Rechercher et remplacer » de VS Code (Cmd + Maj + H) :
 
 | Marqueur | Remplacer par |
 |---|---|
-| `NOM-GITHUB` | ton nom d'utilisateur GitHub |
 | `VIDEO_ID` | l'identifiant de ta vidéo YouTube (ce qui suit `v=` dans le lien) |
 | `TON-PROFIL` | ton identifiant LinkedIn |
 | `TON-ADRESSE@exemple.fr` | ton adresse mail |

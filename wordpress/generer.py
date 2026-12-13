@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 SORTIE = Path(sys.argv[1])
-BASE = "https://NOM-GITHUB.github.io"  # à remplacer par l'adresse GitHub Pages de Noah
+BASE = "https://noahbaccar-design.github.io"  # adresse GitHub Pages de Noah
 IMG = f"{BASE}/assets/web"
 ICO = f"{BASE}/assets/icones-xp"
 VERT_DEMARRER = "linear-gradient(180deg,#3c8f3c 0%,#66c266 8%,#42a442 20%,#3c9c3c 50%,#2f7d2f 100%)"
@@ -169,7 +169,7 @@ def reseaux():
     return ('<!-- wp:social-links {"iconColor":"white","iconColorValue":"#ffffff","className":"is-style-logos-only"} -->\n'
             '<ul class="wp-block-social-links has-icon-color is-style-logos-only">'
             '<!-- wp:social-link {"url":"https://www.linkedin.com/in/TON-PROFIL","service":"linkedin"} /-->'
-            '<!-- wp:social-link {"url":"https://github.com/NOM-GITHUB","service":"github"} /-->'
+            '<!-- wp:social-link {"url":"https://github.com/noahbaccar-design","service":"github"} /-->'
             '<!-- wp:social-link {"url":"mailto:TON-ADRESSE@exemple.fr","service":"mail"} /-->'
             '<!-- wp:social-link {"url":"https://www.youtube.com/@TA-CHAINE","service":"youtube"} /-->'
             "</ul>\n<!-- /wp:social-links -->")
