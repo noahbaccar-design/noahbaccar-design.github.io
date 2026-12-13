@@ -1,0 +1,12 @@
+# Fichiers de macOS
+.DS_Store
+
+# Documents du cours (sujet, tutos) : ils ne sont pas à moi, je ne les republie pas
+docs/
+
+# Notes de travail avec Claude
+CLAUDE.md
+
+# Rendus originaux en 4K : le site utilise les versions web de assets/web/
+assets/stillimage.png
+assets/*.mkv

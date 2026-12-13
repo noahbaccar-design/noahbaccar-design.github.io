@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noah Baccar — Portfolio</title>
+  <meta name="description" content="Noah Baccar, étudiant en BUT Réseaux et Télécommunications à l'IUT de Créteil-Vitry.">
+  <link rel="preload" href="assets/web/intro.jpg" as="image">
+  <link rel="icon" href="assets/icones-xp/drapeau.png">
+  <link rel="stylesheet" href="assets/vendor/xp-boutons.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--
+  TRADUCTION : chaque texte existe deux fois, <… lang="fr"> et <… lang="en">.
+  Seule la langue choisie est affichée. Pour modifier un texte, change les deux versions.
+-->
+
+  <!-- ===================== 1. INTRO ===================== -->
+  <section id="intro" class="scene scene--active" aria-label="Introduction">
+    <img class="intro__media" src="assets/web/intro.jpg" alt="">
+    <video id="video-attente" class="intro__media intro__video" src="assets/web/attente.mp4" muted playsinline preload="auto"></video>
+    <video id="video-transition" class="intro__media intro__video" src="assets/web/transition.mp4" muted playsinline preload="auto"></video>
+
+    <div class="intro__ui">
+      <button id="bouton-entrer" class="bouton-entrer"><span lang="fr">Entrer chez moi</span><span lang="en">Come in</span></button>
+      <button id="passer-intro" class="passer-intro"><span lang="fr">Passer l'intro ›</span><span lang="en">Skip intro ›</span></button>
+    </div>
+  </section>
+
+  <!-- ===================== 2. CHARGEMENT ===================== -->
+  <section id="chargement" class="scene" aria-label="Chargement">
+    <div class="chargement__logo">
+      <span class="chargement__prenom">Noah</span>
+      <span class="chargement__nom">Baccar</span>
+      <span class="chargement__sous-titre"><span lang="fr">Portfolio R&amp;T</span><span lang="en">R&amp;T Portfolio</span></span>
+    </div>
+    <div class="chargement__barre" role="progressbar">
+      <div class="chargement__blocs"><span></span><span></span><span></span></div>
+    </div>
+    <p class="chargement__pied">© 2026 Noah Baccar</p>
+  </section>
+
+  <!-- ===================== 3. BUREAU ===================== -->
+  <section id="bureau" class="scene" aria-label="Bureau">
+
+    <!-- Icônes du bureau : data-fenetre="nom" ouvre le <template id="fen-nom"> plus bas. -->
+    <div class="icones">
+      <button class="icone" data-fenetre="video"><img src="assets/icones-xp/video.png" alt=""><span lang="fr">MA_VIDÉO</span><span lang="en">MY_VIDEO</span></button>
+      <button class="icone" data-fenetre="cv"><img src="assets/icones-xp/cv.png" alt=""><span lang="fr">MON CV</span><span lang="en">MY RESUME</span></button>
+      <button class="icone" data-fenetre="projets"><img src="assets/icones-xp/dossier.png" alt=""><span lang="fr">Mes projets</span><span lang="en">My Projects</span></button>
+      <button class="icone" data-fenetre="competences"><img src="assets/icones-xp/competences.png" alt=""><span lang="fr">Compétences</span><span lang="en">Skills</span></button>
+      <button class="icone" data-fenetre="interets"><img src="assets/icones-xp/interets.png" alt=""><span lang="fr">Centres d'intérêt</span><span lang="en">Interests</span></button>
+      <button class="icone" data-fenetre="projet-pro"><img src="assets/icones-xp/projet-pro.png" alt=""><span lang="fr">Projet pro</span><span lang="en">Career Goals</span></button>
+      <button class="icone" data-fenetre="navigateur"><img src="assets/icones-xp/navigateur.png" alt=""><span lang="fr">Mon blog</span><span lang="en">My Blog</span></button>
+      <button class="icone" data-action="langue"><img src="assets/icones-xp/english.png" alt=""><span lang="fr">English version</span><span lang="en">Version française</span></button>
+    </div>
+
+    <div id="fenetres" class="fenetres"></div>
+
+    <!-- Menu Démarrer -->
+    <div id="menu-demarrer" class="menu-demarrer" hidden>
+      <div class="menu-demarrer__entete">
+        <img class="avatar" src="assets/icones-xp/avatar.png" alt="">
+        <span>Noah Baccar</span>
+      </div>
+      <div class="menu-demarrer__corps">
+        <div class="menu-demarrer__gauche">
+          <!-- TODO Noah : mettre l'adresse de ton site WordPress et ton mail -->
+          <a class="epingle" href="https://noahbaccar.wordpress.com" target="_blank" rel="noopener">
+            <img src="assets/icones-xp/navigateur.png" alt="">
+            <span><b>Internet</b><small><span lang="fr">Mon blog WordPress</span><span lang="en">My WordPress blog</span></small></span>
+          </a>
+          <a class="epingle" href="mailto:adresse@exemple.fr">
+            <img src="assets/icones-xp/mail.png" alt="">
+            <span><b lang="fr">Courrier électronique</b><b lang="en">E-mail</b><small><span lang="fr">M'écrire</span><span lang="en">Write to me</span></small></span>
+          </a>
+          <hr>
+          <button data-fenetre="video"><img src="assets/icones-xp/video.png" alt=""><span lang="fr">Ma vidéo</span><span lang="en">My video</span></button>
+          <button data-fenetre="cv"><img src="assets/icones-xp/cv.png" alt=""><span lang="fr">Mon CV</span><span lang="en">My resume</span></button>
+          <button data-fenetre="competences"><img src="assets/icones-xp/competences.png" alt=""><span lang="fr">Compétences</span><span lang="en">Skills</span></button>
+          <button data-fenetre="interets"><img src="assets/icones-xp/interets.png" alt=""><span lang="fr">Centres d'intérêt</span><span lang="en">Interests</span></button>
+          <button data-fenetre="projet-pro"><img src="assets/icones-xp/projet-pro.png" alt=""><span lang="fr">Projet professionnel</span><span lang="en">Career goals</span></button>
+          <div class="tous-programmes">
+            <button id="bouton-tous-programmes" aria-expanded="false"><b lang="fr">Tous les programmes</b><b lang="en">All Programs</b><span class="fleche-verte"></span></button>
+            <div id="liste-programmes" class="liste-programmes" hidden>
+              <button data-fenetre="video"><img src="assets/icones-xp/video.png" alt=""><span lang="fr">Lecteur Windows Media</span><span lang="en">Windows Media Player</span></button>
+              <button data-fenetre="cv"><img src="assets/icones-xp/cv.png" alt="">WordPad</button>
+              <button data-fenetre="projets"><img src="assets/icones-xp/dossier.png" alt=""><span lang="fr">Mes projets</span><span lang="en">My Projects</span></button>
+              <button data-fenetre="navigateur"><img src="assets/icones-xp/navigateur.png" alt="">Internet Explorer</button>
+              <button data-fenetre="aide"><img src="assets/icones-xp/aide.png" alt=""><span lang="fr">Aide et support</span><span lang="en">Help and Support</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="menu-demarrer__droite">
+          <button data-fenetre="projets"><img src="assets/icones-xp/dossier.png" alt=""><b lang="fr">Mes projets</b><b lang="en">My Projects</b></button>
+          <button data-fenetre="competences"><img src="assets/icones-xp/competences.png" alt=""><b lang="fr">Poste de travail</b><b lang="en">My Computer</b></button>
+          <hr>
+          <!-- TODO Noah : remplacer les # par tes vrais liens -->
+          <a href="#" target="_blank" rel="noopener"><img src="assets/icones-xp/linkedin.png" alt="">LinkedIn</a>
+          <a href="#" target="_blank" rel="noopener"><img src="assets/icones-xp/github.png" alt="">GitHub</a>
+          <hr>
+          <button data-action="langue"><img src="assets/icones-xp/english.png" alt=""><span lang="fr">English version</span><span lang="en">Version française</span></button>
+          <button data-fenetre="aide"><img src="assets/icones-xp/aide.png" alt=""><span lang="fr">Aide et support</span><span lang="en">Help and Support</span></button>
+        </div>
+      </div>
+      <div class="menu-demarrer__pied">
+        <button data-action="fermer-session"><img src="assets/icones-xp/fermer-session.png" alt=""><span lang="fr">Fermer la session</span><span lang="en">Log Off</span></button>
+        <button data-action="fermer-session"><img src="assets/icones-xp/arreter.png" alt=""><span lang="fr">Arrêter l'ordinateur</span><span lang="en">Turn Off Computer</span></button>
+      </div>
+    </div>
+
+    <!-- Barre des tâches -->
+    <footer class="barre-taches">
+      <button id="bouton-demarrer" class="bouton-demarrer" aria-expanded="false" aria-controls="menu-demarrer"><img src="assets/icones-xp/drapeau.png" alt=""><span lang="fr">démarrer</span><span lang="en">start</span></button>
+      <div id="taches" class="taches"></div>
+      <div class="zone-notif"><span id="horloge">--:--</span></div>
+    </footer>
+  </section>
+
+  <!-- ===================== CONTENU DES FENÊTRES =====================
+       <template id="fen-NOM"> = contenu de la fenêtre NOM.
+       data-type   : bloc-notes | wordpad | explorateur | navigateur | lecteur (habillage XP de la fenêtre)
+       data-titre / data-title : titre en français / en anglais
+       data-icone  : petite icône de la barre de titre -->
+
+  <template id="fen-video" data-type="lecteur" data-icone="assets/icones-xp/video.png"
+            data-titre="MA_VIDÉO - Lecteur Windows Media" data-title="MY_VIDEO - Windows Media Player">
+    <!-- TODO Noah : remplacer VIDEO_ID par l'identifiant YouTube de ta vidéo -->
+    <div class="video-cadre" data-youtube="VIDEO_ID">
+      <p class="a-completer"><span lang="fr">La vidéo de présentation arrive bientôt.</span><span lang="en">My introduction video is coming soon.</span></p>
+    </div>
+  </template>
+
+  <template id="fen-cv" data-type="wordpad" data-icone="assets/icones-xp/cv.png"
+            data-titre="MON CV.rtf - WordPad" data-title="MY RESUME.rtf - WordPad">
+    <div lang="fr">
+      <h2>Noah Baccar</h2>
+      <p>Étudiant en 1<sup>re</sup> année de BUT Réseaux et Télécommunications, IUT de Créteil-Vitry (UPEC).</p>
+      <h3>Formation</h3>
+      <ul>
+        <li><b>2026-2027</b> : BUT R&amp;T, IUT de Créteil-Vitry</li>
+        <li class="a-completer"><b>2026</b> : Baccalauréat [spécialités, mention]</li>
+      </ul>
+      <h3>Expériences</h3>
+      <ul>
+        <li class="a-completer">[Stage, job, bénévolat : dates, lieu, missions]</li>
+      </ul>
+      <p><a class="bouton-xp" href="assets/cv-noah-baccar.pdf" download>Télécharger mon CV (PDF)</a></p>
+    </div>
+    <div lang="en">
+      <h2>Noah Baccar</h2>
+      <p>First-year student in a Bachelor of Technology in Networks and Telecommunications (BUT R&amp;T), IUT of Créteil-Vitry (UPEC), near Paris.</p>
+      <h3>Education</h3>
+      <ul>
+        <li><b>2026-2027</b>: BUT R&amp;T, IUT of Créteil-Vitry</li>
+        <li class="a-completer"><b>2026</b>: French Baccalaureate [majors, honours]</li>
+      </ul>
+      <h3>Experience</h3>
+      <ul>
+        <li class="a-completer">[Internship, job, volunteering: dates, place, tasks]</li>
+      </ul>
+      <p><a class="bouton-xp" href="assets/cv-noah-baccar.pdf" download>Download my resume (PDF)</a></p>
+    </div>
+  </template>
+
+  <template id="fen-projets" data-type="explorateur" data-icone="assets/icones-xp/dossier.png"
+            data-titre="Mes projets" data-title="My Projects"
+            data-chemin="C:\Documents and Settings\Noah\Mes projets" data-path="C:\Documents and Settings\Noah\My Projects">
+    <div class="icones icones--dossier">
+      <button class="icone" data-fenetre="projet-1"><img src="assets/icones-xp/projet-site.png" alt=""><span lang="fr">Ce site</span><span lang="en">This website</span></button>
+      <button class="icone" data-fenetre="projet-2"><img src="assets/icones-xp/projet-3d.png" alt=""><span lang="fr">Rendu 3D</span><span lang="en">3D render</span></button>
+    </div>
+  </template>
+
+  <template id="fen-projet-1" data-type="bloc-notes" data-icone="assets/icones-xp/projet-site.png"
+            data-titre="ce_site.txt - Bloc-notes" data-title="this_website.txt - Notepad">
+    <div lang="fr">
+      <h3>Ce portfolio</h3>
+      <p>Site en HTML, CSS et JavaScript, hébergé sur GitHub Pages. L'intro enchaîne une image et deux vidéos que j'ai réalisées en 3D, puis on arrive sur un bureau Windows XP.</p>
+      <p>Compétences : HTML, CSS, JavaScript, Git, GitHub Pages.</p>
+    </div>
+    <div lang="en">
+      <h3>This portfolio</h3>
+      <p>A website built with HTML, CSS and JavaScript, hosted on GitHub Pages. The intro plays a picture and two videos I made in 3D, then you land on a Windows XP desktop.</p>
+      <p>Skills: HTML, CSS, JavaScript, Git, GitHub Pages.</p>
+    </div>
+  </template>
+
+  <template id="fen-projet-2" data-type="bloc-notes" data-icone="assets/icones-xp/projet-3d.png"
+            data-titre="rendu_3d.txt - Bloc-notes" data-title="3d_render.txt - Notepad">
+    <div lang="fr">
+      <h3>Rendu 3D de l'intro</h3>
+      <p class="a-completer">[Logiciel utilisé, temps passé, ce que tu as appris, difficulté rencontrée.]</p>
+    </div>
+    <div lang="en">
+      <h3>3D render of the intro</h3>
+      <p class="a-completer">[Software used, time spent, what you learned, a difficulty you overcame.]</p>
+    </div>
+    <img class="capture" src="assets/web/intro.jpg" alt="">
+  </template>
+
+  <template id="fen-competences" data-type="bloc-notes" data-icone="assets/icones-xp/competences.png"
+            data-titre="competences.txt - Bloc-notes" data-title="skills.txt - Notepad">
+    <div lang="fr">
+      <h3>Réseaux et télécoms</h3>
+      <ul class="a-completer"><li>[ex. : adressage IP, configuration de switchs et routeurs]</li></ul>
+      <h3>Informatique</h3>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Git et GitHub</li>
+        <li class="a-completer">[autres : Linux, Python…]</li>
+      </ul>
+      <h3>Qualités</h3>
+      <ul class="a-completer">
+        <li>[Qualité 1 + exemple concret]</li>
+        <li>[Qualité 2 + exemple concret]</li>
+      </ul>
+    </div>
+    <div lang="en">
+      <h3>Networks and telecoms</h3>
+      <ul class="a-completer"><li>[e.g. IP addressing, switch and router configuration]</li></ul>
+      <h3>Computing</h3>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Git and GitHub</li>
+        <li class="a-completer">[others: Linux, Python…]</li>
+      </ul>
+      <h3>Soft skills</h3>
+      <ul class="a-completer">
+        <li>[Quality 1 + concrete example]</li>
+        <li>[Quality 2 + concrete example]</li>
+      </ul>
+    </div>
+  </template>
+
+  <template id="fen-interets" data-type="bloc-notes" data-icone="assets/icones-xp/interets.png"
+            data-titre="centres_interet.txt - Bloc-notes" data-title="interests.txt - Notepad">
+    <ul lang="fr" class="a-completer">
+      <li>[Centre d'intérêt 1 : ce que tu fais et ce que ça t'apporte]</li>
+      <li>[Centre d'intérêt 2]</li>
+    </ul>
+    <ul lang="en" class="a-completer">
+      <li>[Interest 1: what you do and what it brings you]</li>
+      <li>[Interest 2]</li>
+    </ul>
+  </template>
+
+  <template id="fen-projet-pro" data-type="bloc-notes" data-icone="assets/icones-xp/projet-pro.png"
+            data-titre="projet_pro.txt - Bloc-notes" data-title="career_goals.txt - Notepad">
+    <p lang="fr" class="a-completer">[Pourquoi R&amp;T, quel métier tu vises, quel stage ou alternance tu cherches.]</p>
+    <p lang="en" class="a-completer">[Why R&amp;T, the job you are aiming for, the internship or work-study you are looking for.]</p>
+  </template>
+
+  <template id="fen-navigateur" data-type="navigateur" data-icone="assets/icones-xp/navigateur.png"
+            data-titre="Mon blog - Microsoft Internet Explorer" data-title="My Blog - Microsoft Internet Explorer"
+            data-chemin="https://noahbaccar.wordpress.com" data-path="https://noahbaccar.wordpress.com">
+    <!-- TODO Noah : mettre l'adresse de ton site WordPress ici et dans data-chemin / data-path -->
+    <div class="page-web">
+      <p lang="fr">Mon blog et ma présentation complète sont sur WordPress.</p>
+      <p lang="en">My blog and full presentation are on WordPress.</p>
+      <p><a class="bouton-xp" href="https://noahbaccar.wordpress.com" target="_blank" rel="noopener"><span lang="fr">Ouvrir le site</span><span lang="en">Open the website</span></a></p>
+    </div>
+  </template>
+
+  <template id="fen-aide" data-type="bloc-notes" data-icone="assets/icones-xp/aide.png"
+            data-titre="Aide et support" data-title="Help and Support">
+    <div lang="fr">
+      <h3>Comment naviguer</h3>
+      <ul>
+        <li>Clique sur une icône du bureau pour ouvrir une fenêtre.</li>
+        <li>Déplace les fenêtres par leur barre de titre bleue.</li>
+        <li>Agrandis une fenêtre avec le bouton carré ou en double-cliquant sur sa barre de titre.</li>
+        <li>« English version » passe tout le site en anglais.</li>
+      </ul>
+    </div>
+    <div lang="en">
+      <h3>How to get around</h3>
+      <ul>
+        <li>Click a desktop icon to open a window.</li>
+        <li>Drag windows by their blue title bar.</li>
+        <li>Maximize a window with the square button or by double-clicking its title bar.</li>
+        <li>"Version française" switches the whole site back to French.</li>
+      </ul>
+    </div>
+  </template>
+
+  <div id="voile" class="voile-noir"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
