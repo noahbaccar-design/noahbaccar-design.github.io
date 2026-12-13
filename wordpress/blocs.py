@@ -180,7 +180,7 @@ def bouton(texte, lien, fond="#ffffff", couleur="#000000", bordure="#003c74"):
              "typography": {"fontSize": "13px"}}
     classes, css = ["wp-block-button__link"], []
     styles_couleur(style, classes, css)
-    classes.append("wp-element-button")
+    classes += ["has-custom-font-size", "wp-element-button"]
     bouton_html = balise("button", {"style": style}, '<div class="wp-block-button">', "</div>",
                          f'{ouvrir("a", classes, css, f" href={json.dumps(lien)}")}{texte}</a>')
     return f"<!-- wp:buttons -->\n<div class=\"wp-block-buttons\">{bouton_html}</div>\n<!-- /wp:buttons -->"

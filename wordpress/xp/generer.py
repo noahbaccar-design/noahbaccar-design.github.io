@@ -22,7 +22,7 @@ def fenetre(titre_fenetre, icone, menus, blocs, retour="/"):
                                       "spacing": {"padding": {"top": "0px", "bottom": "0px", "left": "7px", "right": "7px"}},
                                       "typography": {"fontSize": "13px", "fontWeight": "700"}}},
                  '<div class="wp-block-button">', "</div>",
-                 f'<a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="{retour}" '
+                 f'<a class="wp-block-button__link has-text-color has-background has-border-color has-custom-font-size wp-element-button" href="{retour}" '
                  'style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a>')
         + "</div>\n<!-- /wp:buttons -->",
     ], layout={"type": "flex", "flexWrap": "nowrap", "justifyContent": "space-between"},
@@ -44,15 +44,17 @@ def fenetre(titre_fenetre, icone, menus, blocs, retour="/"):
                   layout={"type": "default"})
 
 
-def bureau_fond(blocs, position="center center", largeur="820px"):
-    """Fond d'écran Bliss en bloc Cover pleine largeur."""
+def bureau_fond(blocs, largeur="820px", plein=False):
+    """Fond d'écran Bliss en bloc Cover pleine largeur. plein = contenu bord à bord, sans marge (le bureau)."""
     attrs = {"url": f"{IMG}/bliss.jpg", "dimRatio": 0, "minHeight": 100, "minHeightUnit": "vh", "isDark": False,
              "align": "full", "layout": {"type": "constrained", "contentSize": largeur, "wideSize": "1200px"}}
     classes = ["wp-block-cover", "alignfull", "is-light"]
-    if position != "center center":
-        attrs["contentPosition"] = position
-        classes.append(f"has-custom-content-position is-position-{position.replace(' ', '-')}")
-    ouverture = (f'<div class="{" ".join(classes)}" style="min-height:100vh">'
+    css = "min-height:100vh"
+    if plein:
+        attrs["style"] = {"spacing": {"padding": {"top": "0", "bottom": "0", "left": "0", "right": "0"}}}
+        attrs["layout"] = {"type": "default"}
+        css = "padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;" + css
+    ouverture = (f'<div class="{" ".join(classes)}" style="{css}">'
                  '<span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span>'
                  f'<img class="wp-block-cover__image-background" alt="" src="{IMG}/bliss.jpg" data-object-fit="cover"/>'
                  '<div class="wp-block-cover__inner-container">')
@@ -116,17 +118,18 @@ barre_taches = groupe([menu_demarrer, reseaux()], layout={"type": "flex", "flexW
 # Un groupe "align full" doit porter la classe alignfull
 barre_taches = barre_taches.replace('<div class="wp-block-group has-background"', '<div class="wp-block-group alignfull has-background"', 1)
 
+# Icônes en colonne à gauche, comme sous XP
 grille_icones = groupe([icone_bureau(f"{ICO}/{f}", t, l) for f, t, l in ICONES],
-                       layout={"type": "flex", "flexWrap": "wrap", "justifyContent": "left"},
-                       extra_attrs={"align": "wide"})
-grille_icones = grille_icones.replace('<div class="wp-block-group">', '<div class="wp-block-group alignwide">', 1)
+                       layout={"type": "flex", "orientation": "vertical", "justifyContent": "left"},
+                       style={"spacing": {"padding": {"top": "12px", "bottom": "12px", "left": "12px", "right": "12px"}}})
 
 PAGES = {}
-PAGES["01-bureau"] = bureau_fond([
-    grille_icones,
-    '<!-- wp:spacer {"height":"35vh"} -->\n<div style="height:35vh" aria-hidden="true" class="wp-block-spacer"></div>\n<!-- /wp:spacer -->',
-    barre_taches,
-], position="top left", largeur="1200px")
+# Icônes en haut, barre des tâches poussée en bas sur toute la largeur
+PAGES["01-bureau"] = bureau_fond([groupe(
+    [grille_icones, barre_taches],
+    layout={"type": "flex", "orientation": "vertical", "justifyContent": "stretch", "verticalAlignment": "space-between"},
+    style={"dimensions": {"minHeight": "100vh"}},
+)], plein=True)
 
 # ===================== Pages fenêtres =====================
 PAGES["02-ma-video"] = page_fenetre("MA_VIDÉO - Lecteur Windows Media", f"{ICO}/video.png", MENU_LECTEUR, [

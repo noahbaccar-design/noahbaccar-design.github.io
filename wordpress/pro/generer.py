@@ -134,7 +134,7 @@ PAGES["01-bureau"] = "\n\n".join([
               "#e2e8f0", "21px"),
         boutons(bouton_pro("Voir mes projets", "/experiences/"),
                 bouton_pro("Me contacter", "/contact/", plein=False, sur_fond_sombre=True)),
-    ], hauteur=92, opacite=55),
+    ], hauteur=92, opacite=60),
 
     section([
         surtitre("À propos"),

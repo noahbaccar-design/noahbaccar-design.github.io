@@ -1,25 +1,36 @@
-# Mettre le site sur WordPress.com (version Windows XP)
+# Mettre le site sur WordPress.com : deux versions au choix
 
-Chaque fichier de `pages/` et `articles/` contient le **balisage de blocs** d'une page, prêt à coller.
-Chaque page est une « fenêtre XP » posée sur le fond Bliss. Le bouton ✕ ramène au bureau (ou au dossier parent).
+Les deux versions utilisent les mêmes 12 pages et adresses, et les mêmes 2 articles. Seul le style change :
+
+| Dossier | Style | Fichier à importer |
+|---|---|---|
+| `xp/` | Chaque page est une fenêtre Windows XP sur le fond Bliss | `xp/import-xp.xml` |
+| `pro/` | Portfolio moderne : grandes images en fond fixe au défilement, cartes avec ombre, images agrandies au clic | `pro/import-pro.xml` |
+
+Les images sont copiées dans la **médiathèque WordPress** pendant l'import : le site ne dépend pas de GitHub.
+
+Pour **comparer les deux en ligne**, crée un 2ᵉ site gratuit sur le même compte (**Mon site → Ajouter un site**, par exemple `noahbaccar-pro.wordpress.com`), puis importe une version sur chaque site. Tu supprimeras celui que tu ne gardes pas.
 
 ## Méthode rapide : tout importer d'un coup
 
-Le fichier `import-wordpress.xml` contient **les 12 pages** (avec parents, adresses et modèle « Page sans titre ») et **les 2 articles** (avec catégories et étiquettes).
-
-1. Crée ton site gratuit sur wordpress.com, si ce n'est pas déjà fait.
-2. **Apparence → Thèmes** : active **Twenty Twenty-Four**.
-3. **Outils → Importer → WordPress → Choisir un fichier** : envoie `import-wordpress.xml`. Assigne le contenu à ton compte.
+1. **Apparence → Thèmes** : active **Twenty Twenty-Four**.
+2. Si le site contient déjà des pages ou des articles : mets-les **tous** à la corbeille (y compris « À propos » et « Bonjour tout le monde ») et **vide la corbeille**. Sinon WordPress ignore les pages qui existent déjà et l'adresse `/a-propos/` reste prise.
+3. **Outils → Importer → WordPress** : envoie `xp/import-xp.xml` **ou** `pro/import-pro.xml`. Coche « Télécharger et importer les fichiers joints » si la case apparaît.
 4. **Réglages → Lecture** : page d'accueil statique = **Accueil**.
-5. Ensuite, fais seulement l'**étape 5** plus bas (CV en PDF, formulaire de contact, boutons de partage).
+5. **Pied de page** : Twenty Twenty-Four affiche des liens d'exemple (Team, History, Facebook…). Va dans **Apparence → Éditeur → Compositions → Pied de page** et supprime ces colonnes, ou remplace-les par tes liens.
+6. Fais ensuite l'**étape 5** plus bas (CV en PDF, formulaire de contact, boutons de partage).
 
-Si une page ne s'affiche pas bien après l'import, recolle son fichier de `pages/` comme expliqué à l'étape 2.
-Pour régénérer le fichier après une modification des pages : `python3 wordpress/export_wxr.py`.
+Pour régénérer après une modification d'un script :
+
+```
+python3 wordpress/xp/generer.py && python3 wordpress/export_wxr.py xp
+python3 wordpress/pro/generer.py && python3 wordpress/export_wxr.py pro
+```
 
 ## 0. Avant de commencer (méthode page par page)
 
 1. La page GitHub Pages est en ligne (https://noahbaccar-design.github.io) : les images (fond, icônes XP, captures) sont chargées depuis ce site.
-2. Dans **tous** les fichiers, remplace ces marqueurs avec « Rechercher et remplacer » de VS Code (Cmd + Maj + H) :
+2. Dans **tous** les fichiers de la version choisie, remplace ces marqueurs avec « Rechercher et remplacer » de VS Code (Cmd + Maj + H) :
 
 | Marqueur | Remplacer par |
 |---|---|
