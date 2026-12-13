@@ -3,7 +3,20 @@
 Chaque fichier de `pages/` et `articles/` contient le **balisage de blocs** d'une page, prêt à coller.
 Chaque page est une « fenêtre XP » posée sur le fond Bliss. Le bouton ✕ ramène au bureau (ou au dossier parent).
 
-## 0. Avant de commencer
+## Méthode rapide : tout importer d'un coup
+
+Le fichier `import-wordpress.xml` contient **les 12 pages** (avec parents, adresses et modèle « Page sans titre ») et **les 2 articles** (avec catégories et étiquettes).
+
+1. Crée ton site gratuit sur wordpress.com, si ce n'est pas déjà fait.
+2. **Apparence → Thèmes** : active **Twenty Twenty-Four**.
+3. **Outils → Importer → WordPress → Choisir un fichier** : envoie `import-wordpress.xml`. Assigne le contenu à ton compte.
+4. **Réglages → Lecture** : page d'accueil statique = **Accueil**.
+5. Ensuite, fais seulement l'**étape 5** plus bas (CV en PDF, formulaire de contact, boutons de partage).
+
+Si une page ne s'affiche pas bien après l'import, recolle son fichier de `pages/` comme expliqué à l'étape 2.
+Pour régénérer le fichier après une modification des pages : `python3 wordpress/export_wxr.py`.
+
+## 0. Avant de commencer (méthode page par page)
 
 1. La page GitHub Pages est en ligne (https://noahbaccar-design.github.io) : les images (fond, icônes XP, captures) sont chargées depuis ce site.
 2. Dans **tous** les fichiers, remplace ces marqueurs avec « Rechercher et remplacer » de VS Code (Cmd + Maj + H) :

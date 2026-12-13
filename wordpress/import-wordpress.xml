@@ -1,0 +1,1197 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>Noah Baccar</title>
+  <link>https://noahbaccar.wordpress.com</link>
+  <description>Portfolio de Noah Baccar, BUT R&amp;T</description>
+  <language>fr-FR</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://wordpress.com</wp:base_site_url>
+  <wp:base_blog_url>https://noahbaccar.wordpress.com</wp:base_blog_url>
+  <wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[admin]]></wp:author_login><wp:author_display_name><![CDATA[Noah Baccar]]></wp:author_display_name></wp:author>
+  <wp:category><wp:category_nicename><![CDATA[projets-web]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[Projets web]]></wp:cat_name></wp:category>
+  <wp:category><wp:category_nicename><![CDATA[creation-3d]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[Création 3D]]></wp:cat_name></wp:category>
+  <wp:tag><wp:tag_slug><![CDATA[html]]></wp:tag_slug><wp:tag_name><![CDATA[HTML]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:tag_slug><![CDATA[css]]></wp:tag_slug><wp:tag_name><![CDATA[CSS]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:tag_slug><![CDATA[javascript]]></wp:tag_slug><wp:tag_name><![CDATA[JavaScript]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:tag_slug><![CDATA[github-pages]]></wp:tag_slug><wp:tag_name><![CDATA[GitHub Pages]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:tag_slug><![CDATA[3d]]></wp:tag_slug><wp:tag_name><![CDATA[3D]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:tag_slug><![CDATA[rendu]]></wp:tag_slug><wp:tag_name><![CDATA[rendu]]></wp:tag_name></wp:tag>
+  <wp:tag><wp:tag_slug><![CDATA[animation]]></wp:tag_slug><wp:tag_name><![CDATA[animation]]></wp:tag_name></wp:tag>
+
+  <item>
+    <title>Accueil</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"},"contentPosition":"top left"} -->
+<div class="wp-block-cover alignfull is-light has-custom-content-position is-position-top-left" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"align":"wide","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"left"}} -->
+<div class="wp-block-group alignwide">
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/ma-video/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/video.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#ffffff"}}},"color":{"text":"#ffffff"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#ffffff;font-size:12px"><a href="/ma-video/">MA_VIDÉO</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/a-propos/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/cv.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#ffffff"}}},"color":{"text":"#ffffff"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#ffffff;font-size:12px"><a href="/a-propos/">MON CV</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/experiences/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/dossier.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#ffffff"}}},"color":{"text":"#ffffff"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#ffffff;font-size:12px"><a href="/experiences/">Mes projets</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/competences/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/competences.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#ffffff"}}},"color":{"text":"#ffffff"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#ffffff;font-size:12px"><a href="/competences/">Compétences</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/a-propos/centres-interet/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/interets.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#ffffff"}}},"color":{"text":"#ffffff"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#ffffff;font-size:12px"><a href="/a-propos/centres-interet/">Centres d'intérêt</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/a-propos/projet-pro/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/projet-pro.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#ffffff"}}},"color":{"text":"#ffffff"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#ffffff;font-size:12px"><a href="/a-propos/projet-pro/">Projet pro</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/blog/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/navigateur.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#ffffff"}}},"color":{"text":"#ffffff"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#ffffff;font-size:12px"><a href="/blog/">Mon blog</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/contact/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/mail.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#ffffff"}}},"color":{"text":"#ffffff"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#ffffff;font-size:12px"><a href="/contact/">Contact</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/a-propos/english/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/english.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#ffffff"}}},"color":{"text":"#ffffff"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#ffffff;font-size:12px"><a href="/a-propos/english/">English version</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:spacer {"height":"35vh"} -->
+<div style="height:35vh" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer -->
+
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#3168d5 0%,#4993e6 6%,#2157d7 15%,#245ddb 85%,#1941a5 100%)"},"spacing":{"padding":{"top":"3px","bottom":"3px","left":"0px","right":"10px"}}},"align":"full","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"top"}} -->
+<div class="wp-block-group alignfull has-background" style="background:linear-gradient(180deg,#3168d5 0%,#4993e6 6%,#2157d7 15%,#245ddb 85%,#1941a5 100%);padding-top:3px;padding-right:10px;padding-bottom:3px;padding-left:0px">
+<!-- wp:details {"style":{"color":{"background":"#3c9c3c","text":"#ffffff"},"border":{"radius":{"topRight":"10px","bottomRight":"10px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"12px","right":"16px"}},"typography":{"fontSize":"16px","fontStyle":"italic","fontWeight":"700"}}} -->
+<details class="wp-block-details has-text-color has-background" style="border-top-right-radius:10px;border-bottom-right-radius:10px;color:#ffffff;background-color:#3c9c3c;padding-top:4px;padding-right:16px;padding-bottom:4px;padding-left:12px;font-size:16px;font-style:italic;font-weight:700"><summary>démarrer</summary><!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#0831d9","width":"2px"},"typography":{"fontSize":"13px","fontStyle":"normal","fontWeight":"400"},"spacing":{"padding":{"top":"0px","bottom":"10px","left":"0px","right":"0px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#0831d9;border-width:2px;padding-top:0px;padding-right:0px;padding-bottom:10px;padding-left:0px;font-size:13px;font-style:normal;font-weight:400">
+<!-- wp:paragraph {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)","text":"#ffffff"},"typography":{"fontSize":"16px","fontWeight":"700"},"spacing":{"padding":{"top":"8px","bottom":"8px","left":"10px","right":"10px"}}}} -->
+<p class="has-text-color has-background" style="color:#ffffff;background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);padding-top:8px;padding-right:10px;padding-bottom:8px;padding-left:10px;font-size:16px;font-weight:700">Noah Baccar</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:page-list /-->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"13px"}}} -->
+<p style="font-size:13px"><strong>Articles récents</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:latest-posts {"postsToShow":3} /-->
+
+<!-- wp:social-links {"className":"is-style-logos-only"} -->
+<ul class="wp-block-social-links is-style-logos-only"><!-- wp:social-link {"url":"https://www.linkedin.com/in/TON-PROFIL","service":"linkedin"} /--><!-- wp:social-link {"url":"https://github.com/noahbaccar-design","service":"github"} /--><!-- wp:social-link {"url":"mailto:TON-ADRESSE@exemple.fr","service":"mail"} /--><!-- wp:social-link {"url":"https://www.youtube.com/@TA-CHAINE","service":"youtube"} /--></ul>
+<!-- /wp:social-links -->
+</div>
+<!-- /wp:group --></details>
+<!-- /wp:details -->
+
+<!-- wp:social-links {"iconColor":"white","iconColorValue":"#ffffff","className":"is-style-logos-only"} -->
+<ul class="wp-block-social-links has-icon-color is-style-logos-only"><!-- wp:social-link {"url":"https://www.linkedin.com/in/TON-PROFIL","service":"linkedin"} /--><!-- wp:social-link {"url":"https://github.com/noahbaccar-design","service":"github"} /--><!-- wp:social-link {"url":"mailto:TON-ADRESSE@exemple.fr","service":"mail"} /--><!-- wp:social-link {"url":"https://www.youtube.com/@TA-CHAINE","service":"youtube"} /--></ul>
+<!-- /wp:social-links -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[bureau]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>1</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>Ma vidéo</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/video.png" alt=""> MA_VIDÉO - Lecteur Windows Media</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">Fichier&nbsp;&nbsp;&nbsp;Affichage&nbsp;&nbsp;&nbsp;Lecture&nbsp;&nbsp;&nbsp;Outils&nbsp;&nbsp;&nbsp;?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:embed {"url":"https://www.youtube.com/watch?v=VIDEO_ID","type":"video","providerNameSlug":"youtube","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://www.youtube.com/watch?v=VIDEO_ID
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:paragraph -->
+<p>Ma vidéo de présentation : qui je suis, mon parcours et ce que je recherche.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>2</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[ma-video]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>2</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>À propos</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/cv.png" alt=""> MON CV.rtf - WordPad</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">Fichier&nbsp;&nbsp;&nbsp;Edition&nbsp;&nbsp;&nbsp;Affichage&nbsp;&nbsp;&nbsp;Insertion&nbsp;&nbsp;&nbsp;Format&nbsp;&nbsp;&nbsp;?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Noah Baccar</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Étudiant en 1<sup>re</sup> année de BUT Réseaux et Télécommunications à l'IUT de Créteil-Vitry (UPEC).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Formation</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>2026-2027</strong> : BUT R&amp;T, IUT de Créteil-Vitry</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><strong>2026</strong> : Baccalauréat <mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[spécialités, mention]</em></mark></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Expériences</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Stage, job, bénévolat : dates, lieu, missions]</em></mark></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Mon CV complet</h3>
+<!-- /wp:heading -->
+
+<!-- wp:file {"href":"https://noahbaccar-design.github.io/assets/cv-noah-baccar.pdf","displayPreview":false} -->
+<div class="wp-block-file"><a href="https://noahbaccar-design.github.io/assets/cv-noah-baccar.pdf">CV Noah Baccar (PDF)</a><a href="https://noahbaccar-design.github.io/assets/cv-noah-baccar.pdf" class="wp-block-file__button wp-element-button" download>Télécharger</a></div>
+<!-- /wp:file -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">En savoir plus</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><a href="/a-propos/centres-interet/">Mes centres d'intérêt</a></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><a href="/a-propos/projet-pro/">Mon projet professionnel</a></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><a href="/a-propos/english/">English version</a></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>3</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[a-propos]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>3</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>Centres d'intérêt</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/interets.png" alt=""> centres_interet.txt - Bloc-notes</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/a-propos/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">Fichier&nbsp;&nbsp;&nbsp;Edition&nbsp;&nbsp;&nbsp;Format&nbsp;&nbsp;&nbsp;Affichage&nbsp;&nbsp;&nbsp;?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Centres d'intérêt</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Centre d'intérêt 1 : ce que tu fais et ce que ça t'apporte]</em></mark></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Centre d'intérêt 2]</em></mark></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>4</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[centres-interet]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>3</wp:post_parent>
+    <wp:menu_order>4</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>Projet professionnel</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/projet-pro.png" alt=""> projet_pro.txt - Bloc-notes</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/a-propos/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">Fichier&nbsp;&nbsp;&nbsp;Edition&nbsp;&nbsp;&nbsp;Format&nbsp;&nbsp;&nbsp;Affichage&nbsp;&nbsp;&nbsp;?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Projet professionnel</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Pourquoi R&amp;T, quel métier tu vises, quel stage ou alternance tu cherches.]</em></mark></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>5</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[projet-pro]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>3</wp:post_parent>
+    <wp:menu_order>5</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>English version</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/english.png" alt=""> about_me.txt - Notepad</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/a-propos/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">File&nbsp;&nbsp;&nbsp;Edit&nbsp;&nbsp;&nbsp;Format&nbsp;&nbsp;&nbsp;View&nbsp;&nbsp;&nbsp;Help</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">About me</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Hi, I'm Noah Baccar, a first-year student in Networks and Telecommunications (BUT R&amp;T) at the IUT of Créteil-Vitry, near Paris.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[What you enjoy, your main skills, the internship or work-study you are looking for.]</em></mark></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Skills</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>HTML, CSS, JavaScript</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Git and GitHub</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Networking skills: IP addressing, switches, routers…]</em></mark></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>6</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[english]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>3</wp:post_parent>
+    <wp:menu_order>6</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>Expériences</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/dossier.png" alt=""> Mes projets</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">Fichier&nbsp;&nbsp;&nbsp;Edition&nbsp;&nbsp;&nbsp;Affichage&nbsp;&nbsp;&nbsp;Favoris&nbsp;&nbsp;&nbsp;Outils&nbsp;&nbsp;&nbsp;?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"12px"}}} -->
+<p style="font-size:12px">Adresse : C:\Documents and Settings\Noah\Mes projets</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap"}} -->
+<div class="wp-block-group">
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/experiences/projet-portfolio/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/projet-site.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#000000"}}},"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#000000;font-size:12px"><a href="/experiences/projet-portfolio/">Ce site</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"4px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group" style="padding-top:4px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"custom","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full is-resized"><a href="/experiences/projet-rendu-3d/"><img src="https://noahbaccar-design.github.io/assets/icones-xp/projet-3d.png" alt="" style="width:40px;height:40px"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"align":"center","style":{"elements":{"link":{"color":{"text":"#000000"}}},"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-align-center has-text-color has-link-color" style="color:#000000;font-size:12px"><a href="/experiences/projet-rendu-3d/">Rendu 3D</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"12px"}}} -->
+<p style="font-size:12px">Clique sur un projet pour l'ouvrir.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>7</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[experiences]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>7</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>Projet : mon portfolio</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/projet-site.png" alt=""> ce_site.txt - Bloc-notes</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/experiences/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">Fichier&nbsp;&nbsp;&nbsp;Edition&nbsp;&nbsp;&nbsp;Format&nbsp;&nbsp;&nbsp;Affichage&nbsp;&nbsp;&nbsp;?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Projet : mon portfolio façon Windows XP</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Site en HTML, CSS et JavaScript hébergé sur GitHub Pages. L'intro enchaîne une image et deux vidéos que j'ai réalisées en 3D, puis on arrive sur un bureau Windows XP : fenêtres déplaçables, menu Démarrer, version anglaise.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Compétences :</strong> HTML, CSS, JavaScript, Git, GitHub Pages, montage vidéo.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"custom","linkTarget":"_blank","rel":"noreferrer noopener"} -->
+<figure class="wp-block-image size-large"><a href="https://noahbaccar-design.github.io/" target="_blank" rel="noreferrer noopener"><img src="https://noahbaccar-design.github.io/assets/web/capture-bureau.jpg" alt="Capture du bureau XP de mon portfolio"/></a></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"12px"}}} -->
+<p style="font-size:12px">Clique sur l'image pour ouvrir le site.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>8</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[projet-portfolio]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>7</wp:post_parent>
+    <wp:menu_order>8</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>Projet : rendu 3D</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/projet-3d.png" alt=""> rendu_3d.txt - Bloc-notes</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/experiences/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">Fichier&nbsp;&nbsp;&nbsp;Edition&nbsp;&nbsp;&nbsp;Format&nbsp;&nbsp;&nbsp;Affichage&nbsp;&nbsp;&nbsp;?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Projet : rendu 3D de l'intro</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Logiciel utilisé, temps passé, ce que tu as appris, difficulté rencontrée.]</em></mark></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://noahbaccar-design.github.io/assets/web/intro.jpg" alt=""/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://noahbaccar-design.github.io/assets/web/rendu-zoom.jpg" alt=""/></figure>
+<!-- /wp:image --></figure>
+<!-- /wp:gallery -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>9</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[projet-rendu-3d]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>7</wp:post_parent>
+    <wp:menu_order>9</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>Compétences</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/competences.png" alt=""> competences.txt - Bloc-notes</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">Fichier&nbsp;&nbsp;&nbsp;Edition&nbsp;&nbsp;&nbsp;Format&nbsp;&nbsp;&nbsp;Affichage&nbsp;&nbsp;&nbsp;?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Réseaux et télécoms</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[ex. : adressage IP, configuration de switchs et routeurs]</em></mark></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Informatique</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>HTML, CSS, JavaScript</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Git et GitHub</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[autres : Linux, Python…]</em></mark></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Qualités</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Qualité 1 + exemple concret]</em></mark></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Qualité 2 + exemple concret]</em></mark></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"radius":"3px","width":"1px","color":"#003c74"},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"14px","right":"14px"}},"typography":{"fontSize":"13px"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" style="color:#000000;background-color:#ffffff;border-color:#003c74;border-width:1px;border-radius:3px;padding-top:4px;padding-right:14px;padding-bottom:4px;padding-left:14px;font-size:13px" href="/experiences/">Voir mes projets</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>10</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[competences]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>10</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>Blog</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/navigateur.png" alt=""> Mon blog - Microsoft Internet Explorer</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">Fichier&nbsp;&nbsp;&nbsp;Edition&nbsp;&nbsp;&nbsp;Affichage&nbsp;&nbsp;&nbsp;Favoris&nbsp;&nbsp;&nbsp;Outils&nbsp;&nbsp;&nbsp;?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"12px"}}} -->
+<p style="font-size:12px">Adresse : https://noahbaccar.wordpress.com/blog/</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Mes derniers articles</h3>
+<!-- /wp:heading -->
+
+<!-- wp:latest-posts {"displayPostContent":true,"excerptLength":30,"displayPostDate":true} /-->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Catégories</h3>
+<!-- /wp:heading -->
+
+<!-- wp:categories /-->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Étiquettes</h3>
+<!-- /wp:heading -->
+
+<!-- wp:tag-cloud /-->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>11</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[blog]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>11</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>Contact</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:cover {"url":"https://noahbaccar-design.github.io/assets/web/bliss.jpg","dimRatio":0,"minHeight":100,"minHeightUnit":"vh","isDark":false,"align":"full","layout":{"type":"constrained","contentSize":"820px","wideSize":"1200px"}} -->
+<div class="wp-block-cover alignfull is-light" style="min-height:100vh"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="https://noahbaccar-design.github.io/assets/web/bliss.jpg" data-object-fit="cover"/><div class="wp-block-cover__inner-container">
+<!-- wp:group {"style":{"color":{"background":"#ece9d8"},"border":{"color":"#0831d9","width":"3px","radius":{"topLeft":"9px","topRight":"9px"}},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background has-border-color" style="background-color:#ece9d8;border-color:#0831d9;border-width:3px;border-top-left-radius:9px;border-top-right-radius:9px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px">
+<!-- wp:group {"style":{"color":{"gradient":"linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%)"},"border":{"radius":{"topLeft":"7px","topRight":"7px"}},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"8px","right":"6px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group has-background" style="background:linear-gradient(180deg,#0997ff 0%,#0053ee 8%,#0050ee 40%,#0066ff 88%,#005bff 95%,#003dd7 100%);border-top-left-radius:7px;border-top-right-radius:7px;padding-top:4px;padding-right:6px;padding-bottom:4px;padding-left:8px">
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"14px","fontWeight":"700"}}} -->
+<p class="has-text-color" style="color:#ffffff;font-size:14px;font-weight:700"><img class="wp-image-0" style="width:16px" src="https://noahbaccar-design.github.io/assets/icones-xp/mail.png" alt=""> Nouveau message - Outlook Express</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#d8462a","text":"#ffffff"},"border":{"radius":"3px","width":"1px","color":"#ffffff"},"spacing":{"padding":{"top":"0px","bottom":"0px","left":"7px","right":"7px"}},"typography":{"fontSize":"13px","fontWeight":"700"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="/" style="border-color:#ffffff;border-width:1px;border-radius:3px;color:#ffffff;background-color:#d8462a;padding-top:0px;padding-right:7px;padding-bottom:0px;padding-left:7px;font-size:13px;font-weight:700">✕</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"2px","bottom":"4px","left":"4px","right":"4px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:2px;padding-right:4px;padding-bottom:4px;padding-left:4px">
+<!-- wp:paragraph {"style":{"color":{"text":"#000000"},"typography":{"fontSize":"12px"}}} -->
+<p class="has-text-color" style="color:#000000;font-size:12px">Fichier&nbsp;&nbsp;&nbsp;Edition&nbsp;&nbsp;&nbsp;Affichage&nbsp;&nbsp;&nbsp;Insertion&nbsp;&nbsp;&nbsp;Format&nbsp;&nbsp;&nbsp;Outils&nbsp;&nbsp;&nbsp;Message&nbsp;&nbsp;&nbsp;?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff","text":"#000000"},"border":{"color":"#7f9db9","width":"1px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"20px","right":"20px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background has-border-color" style="color:#000000;background-color:#ffffff;border-color:#7f9db9;border-width:1px;padding-top:16px;padding-right:20px;padding-bottom:16px;padding-left:20px">
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Me contacter</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Par mail : <a href="mailto:TON-ADRESSE@exemple.fr">TON-ADRESSE@exemple.fr</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sur les réseaux :</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:social-links {"className":"is-style-default"} -->
+<ul class="wp-block-social-links is-style-default"><!-- wp:social-link {"url":"https://www.linkedin.com/in/TON-PROFIL","service":"linkedin"} /--><!-- wp:social-link {"url":"https://github.com/noahbaccar-design","service":"github"} /--><!-- wp:social-link {"url":"mailto:TON-ADRESSE@exemple.fr","service":"mail"} /--><!-- wp:social-link {"url":"https://www.youtube.com/@TA-CHAINE","service":"youtube"} /--></ul>
+<!-- /wp:social-links -->
+
+<!-- wp:paragraph -->
+<p><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Ajoute ici le bloc « Formulaire » : + → Formulaire → Formulaire de contact.]</em></mark></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div></div>
+<!-- /wp:cover -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>12</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[contact]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>12</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+      <wp:meta_value><![CDATA[page-no-title]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title>Mon portfolio façon Windows XP : comment je l'ai construit</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Pour la SAÉ 1.4 « Se présenter sur Internet », je devais créer une page personnelle hébergée sur GitHub Pages. Plutôt qu'un CV classique, j'ai voulu que la visite ressemble à une expérience : on entre dans ma chambre, on s'assoit devant un vieux PC, et on navigue dans Windows XP.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Une intro en trois temps</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>La page s'ouvre sur une image fixe en 3D. Si on attend, une courte animation se joue : la personne bouge la souris. Quand on clique sur « Entrer chez moi », une vidéo zoome dans l'écran, puis un écran de chargement façon Windows XP s'affiche.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Un vrai bureau en HTML</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Les icônes, la barre des tâches et le menu Démarrer sont recréés en HTML et CSS. Chaque icône ouvre une fenêtre que l'on peut déplacer, agrandir, réduire ou fermer, comme sous XP. Le contenu de chaque fenêtre est écrit directement dans le code, ce qui permet de le modifier en quelques secondes.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Ce que j'ai appris</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Organiser un site en scènes (intro, chargement, bureau) avec JavaScript</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Convertir des vidéos pour le web (MP4 lisible sur tous les navigateurs)</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Rendre une interface utilisable sur téléphone</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Publier un site avec Git et GitHub Pages</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"custom","linkTarget":"_blank","rel":"noreferrer noopener"} -->
+<figure class="wp-block-image size-large"><a href="https://noahbaccar-design.github.io/" target="_blank" rel="noreferrer noopener"><img src="https://noahbaccar-design.github.io/assets/web/capture-bureau.jpg" alt="Le bureau Windows XP de mon portfolio"/></a></figure>
+<!-- /wp:image -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>21</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[portfolio-windows-xp]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="projets-web"><![CDATA[Projets web]]></category>
+    <category domain="post_tag" nicename="html"><![CDATA[HTML]]></category>
+    <category domain="post_tag" nicename="css"><![CDATA[CSS]]></category>
+    <category domain="post_tag" nicename="javascript"><![CDATA[JavaScript]]></category>
+    <category domain="post_tag" nicename="github-pages"><![CDATA[GitHub Pages]]></category>
+  </item>
+  <item>
+    <title>De la 3D à l'écran : l'intro de mon site</title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>L'intro de mon portfolio est une scène 3D que j'ai réalisée moi-même : une chambre, un bureau et un PC des années 2000 allumé sur Windows XP.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">La scène</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Explique comment tu as modélisé la scène : logiciel utilisé, objets, éclairage, temps passé.]</em></mark></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Les animations</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>J'ai rendu deux animations à 24 images par seconde : une boucle d'attente où la personne bouge la souris, et une transition qui zoome dans l'écran du PC. La première et la dernière image de l'attente sont identiques à l'image fixe, ce qui rend l'enchaînement invisible.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><mark style="background-color:rgba(0,0,0,0);color:#b3261e" class="has-inline-color"><em>[Une difficulté rencontrée et comment tu l'as résolue.]</em></mark></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://noahbaccar-design.github.io/assets/web/intro.jpg" alt=""/></figure>
+<!-- /wp:image -->
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://noahbaccar-design.github.io/assets/web/rendu-zoom.jpg" alt=""/></figure>
+<!-- /wp:image --></figure>
+<!-- /wp:gallery -->
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>22</wp:post_id>
+    <wp:post_date><![CDATA[2026-12-13 12:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-12-13 12:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[open]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[intro-3d]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:post_password><![CDATA[]]></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="creation-3d"><![CDATA[Création 3D]]></category>
+    <category domain="post_tag" nicename="3d"><![CDATA[3D]]></category>
+    <category domain="post_tag" nicename="rendu"><![CDATA[rendu]]></category>
+    <category domain="post_tag" nicename="animation"><![CDATA[animation]]></category>
+  </item>
+</channel>
+</rss>
